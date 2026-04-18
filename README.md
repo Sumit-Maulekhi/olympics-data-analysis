@@ -7,7 +7,9 @@ Built using **Streamlit** and **Plotly** to visualize trends, performance, and a
 
 ## 🚀 Live Demo
 
-Coming soon... *(Deployment in progress)*
+Experience the interactive dashboard here:  
+
+👉  https://olympics-analysis-by-sumit.streamlit.app/  
 
 ---
 
